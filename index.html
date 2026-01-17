@@ -3,12 +3,128 @@
 <head>              
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sample Page</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
-</head>
+    <title>DG Website</title>
 
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="css/style.css">
 
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+
+ </head>
+    
 <body>  
 
-    
+
+    <!-- Header Content-->
+    <header class="main-header p-[8px]">
+        <!-- Logo-->
+        <div class="Logo">
+            <span>D</span>
+        </div>
+
+        <!-- Navigation Menu-->
+        <nav class="flex">
+                <a class="border p-2 rounded" href="#home-page">Home</a>    
+                <a class="border p-2 rounded" href="#our-profile">Our Profile</a>
+                <a class="border p-2 rounded" href="#portofolio">Portofolio</a> 
+                <a class="border p-2 rounded" href="#message-us">Message Us</a>  
+        </nav>
+    </header>
+
+    <hr/>
+
+    <!-- Main Content-->    
+    <main>  
+        <!-- Home Page -->
+       <section id="home-page" class="min-h-[500px] px-20 py-4">
+            <h2 class="text-xl font-bold" id="welcome-speech">Hi, Welcome to DG Website!</h2>
+            <p class="pt-2">Ini adalah website latihan pertama </p>
+        <div class="pt-10 h-64 flex items-center justify-center text-gray-400">
+            1366 x 578
+       
+        </div>
+        </section>
+        <hr/>
+            
+<!-- OUR HEADQUARTER -->
+    <section class="px-20 py-4">
+     <h2 class="text-xl font-bold mb-6">Our Headquarter</h2>
+
+     <div class="flex gap-12 flex-wrap">
+        <div class="text-center">
+         <div class="circle"></div>
+        <p>Jakarta</p>
+    </div>
+         <div class="text-center">
+         <div class="circle"></div>
+        <p>Bandung</p>
+    </div>
+    <div class="text-center">
+        <div class="circle"></div>
+        <p>Surabaya</p>
+        </div>
+    </div>
+    </section>
+
+    <hr/>
+
+       
+        <!-- Message Us Page -->
+        <section id="message-us" class="min-h-[500px] px-20 py-4">
+            <header>
+            <h2 class="text-xl font-bold">Message Us</h2>
+            <p class="pt-2">Feel free to reach out for collaborations or inquiries.</p>
+            </header>
+
+            <form class="messageForm">
+                <div class="mt-4">
+                    <label>Nama:</label>
+                    <input type="text" placeholder="Nama" class="border p-2 rounded"/>
+                </div>
+
+                 <div class="mt-4">
+                    <label>Tanggal Lahir:</label>
+                    <input type="date" placeholder="birth" class="border p-2 rounded"/>
+                </div>
+
+                 <div class="mt-4">
+                    <label>Jenis Kelamin:</label>
+                    <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki
+                    <input type="radio" name="gender" value="Perempuan"> Perempuan
+                </div>
+
+                <div class="mt-4">
+                    <label>Pesan:</label>
+                    <textarea class="px-4 py-2 border max-w-xl rounded" placeholder="Pesan"></textarea>
+                </div>
+                <button class="px-4 py-2 border bg-gray-100 hover:bg-gray-200 max-w-xl rounded" type="submit">
+                Submit
+            </form>
+        </section>
+
+    </main>
+
+  
+
+    <!-- HASIL DI BAWAH -->
+  <div class="border px-20 text-sm" id="result">
+        <p><strong>Current Time:</strong></p>
+        <p>—</p>
+  </div>
+</section>
+
+
+    <hr/>
+  <!-- Footer Content-->
+    <footer class="Footer">
+        <div class="px-4">Created By RevoU
+            
+        </div>
+    </footer>
+
+    <!-- JS Eksrernal -->
+     <script src="js/script.js"></script>
+</body>
+</html>
